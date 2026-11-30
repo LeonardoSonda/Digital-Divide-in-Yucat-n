@@ -58,7 +58,7 @@ df_resultado = pd.DataFrame({
     "Pct_Sin_Internet_Vol": top10_abs["PCT_NO_INTER"].round(2),
 })
 
-out_csv = Path.cwd() / "question4.csv"
+out_csv = Path.cwd() / "pregunta_6_resultado.csv"
 df_resultado.to_csv(out_csv, index=False, encoding="utf-8-sig")
 
 # 7. Generar y guardar gráfica comparativa en PNG 
@@ -96,7 +96,7 @@ axes[1].set_ylabel("")
 axes[1].grid(True, axis="x", linestyle="--", alpha=0.4)
 
 plt.tight_layout()
-out_png = Path.cwd() / "question4.png"
+out_png = Path.cwd() / "pregunta_6_resultado.csv"
 plt.savefig(out_png, dpi=300)
 plt.close()
 
