@@ -38,7 +38,8 @@ Digital-Divide-in-Yucat-n/
 │   ├── DataImputation.py
 │   ├── Question6.py
 │   ├── pregunta_1_priorizacion.py
-│   └── pregunta_2_limitaciones_2020.py
+│   ├── pregunta_2_limitaciones_2020.py
+│   └── pregunta_3_concentracion.py
 ├── logo_upy.png
 └── README.md
 ```
@@ -49,6 +50,7 @@ Digital-Divide-in-Yucat-n/
 |---|---|---|
 | 1 | ¿Cómo cambia la priorización de los municipios dependiendo de si el criterio es la proporción de viviendas sin acceso o el número de viviendas afectadas? | `DataProject/pregunta_1_priorizacion.py` |
 | 2 | ¿Qué limitaciones surgen al utilizar datos de 2020 para tomar una decisión actual? | `DataProject/pregunta_2_limitaciones_2020.py` |
+| 3 | ¿Qué municipios concentran el mayor número de viviendas sin acceso a internet? | `DataProject/pregunta_3_concentracion.py` |
 | 6 | ¿Coinciden los municipios con mayor proporción de hogares sin acceso a Internet con aquellos que tienen mayor volumen de hogares afectados? | `DataProject/Question6.py` |
 
 ## Requisitos
@@ -85,6 +87,13 @@ python pregunta_1_priorizacion.py
 ```
 python pregunta_2_limitaciones_2020.py
 ```
+
+**Pregunta 3:**
+
+```
+python pregunta_3_concentracion.py
+```
+
 **Pregunta 6:**
 
 ```
@@ -102,6 +111,7 @@ CSV_PATH = r"C:\ruta\completa\conjunto_de_datos_ageb_urbana_31_cpv2020.csv"
 |---|---|---|
 | Pregunta 1 | Rankings por proporción y por número de viviendas sin internet, correlación de Spearman, coincidencia en el Top 10 | `pregunta_1_resultado.csv`, `pregunta_1_priorizacion.png` |
 | Pregunta 2 | Antigüedad y cobertura del dato, alcance de la variable de internet, sensibilidad de la priorización | `pregunta_2_sensibilidad.csv`, `pregunta_2_limitaciones_2020.png` |
+| Pregunta 3 | Comprobaciones de calidad (faltantes, suma municipal = total estatal), Top 10 municipios por número de viviendas sin internet con su % del total estatal y % acumulado, municipios necesarios para reunir el 50% y el 80%, comprobación con `VIVPARH_CV` | `pregunta_3_resultado.csv`, `pregunta_3_concentracion.png` |
 | Pregunta 6 | Rankings del Top 10 por mayor % sin Internet y por mayor volumen sin Internet, coincidencia en el Top 10 y correlación de Pearson | `pregunta_6_resultado.csv`, `pregunta_6_comparacion.png` |
 
 Los archivos se guardan en la carpeta desde donde se ejecuta el comando.
@@ -111,6 +121,12 @@ Los archivos se guardan en la carpeta desde donde se ejecuta el comando.
 - "Sin acceso" se define como viviendas particulares habitadas sin internet: `TVIVPARHAB - VPH_INTER`.
 - Los datos son solo del ámbito urbano y las celdas confidenciales del INEGI (`*`) se tratan como valores faltantes.
 - La simulación de la Pregunta 2 usa supuestos hipotéticos de cambio desde 2020 para medir sensibilidad; no son estimaciones reales. Se pueden ajustar en las constantes `CIERRE_BRECHA` y `CRECIM_VIVIENDAS`.
+
+## Hallazgo principal de la Pregunta 3
+
+Yucatán tenía 318,943 viviendas sin internet en 2020. Mérida concentra 86,606 (27.2% del total estatal), seguida de Kanasín (6.7%), Tizimín (4.7%), Valladolid (3.9%) y Umán (3.1%). Solo 7 de los 106 municipios reúnen la mitad de las viviendas sin internet y el Top 10 reúne el 56.6%. Mérida encabeza la lista por su tamaño, no por su carencia: su porcentaje de viviendas sin internet (28.5%) es el más bajo del estado.
+
+![Pregunta 3](DataProject/pregunta_3_concentracion.png)
 
 ## Fuente de datos
 
