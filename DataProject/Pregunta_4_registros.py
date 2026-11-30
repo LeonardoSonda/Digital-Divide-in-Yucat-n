@@ -136,4 +136,4 @@ axes[1].legend(['Localidades urbanas', 'Resto (rural)'])
 
 plt.tight_layout()
 plt.savefig('pregunta_4_registros.png', dpi=150)
-plt.show()
+plt.show() 
