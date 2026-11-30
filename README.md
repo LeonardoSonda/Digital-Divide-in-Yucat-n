@@ -36,7 +36,7 @@ Digital-Divide-in-Yucat-n/
 │   ├── DataCleaning.py
 │   ├── DataExploration.py
 │   ├── DataImputation.py
-│   ├── Question4.py
+│   ├── Question6.py
 │   ├── pregunta_1_priorizacion.py
 │   └── pregunta_2_limitaciones_2020.py
 ├── logo_upy.png
@@ -49,7 +49,7 @@ Digital-Divide-in-Yucat-n/
 |---|---|---|
 | 1 | ¿Cómo cambia la priorización de los municipios dependiendo de si el criterio es la proporción de viviendas sin acceso o el número de viviendas afectadas? | `DataProject/pregunta_1_priorizacion.py` |
 | 2 | ¿Qué limitaciones surgen al utilizar datos de 2020 para tomar una decisión actual? | `DataProject/pregunta_2_limitaciones_2020.py` |
-| 4 | ¿Coinciden los municipios con mayor proporción de hogares sin acceso a Internet con aquellos que tienen mayor volumen de hogares afectados? | `DataProject/Question4.py` |
+| 6 | ¿Coinciden los municipios con mayor proporción de hogares sin acceso a Internet con aquellos que tienen mayor volumen de hogares afectados? | `DataProject/Question6.py` |
 
 ## Requisitos
 
@@ -85,10 +85,10 @@ python pregunta_1_priorizacion.py
 ```
 python pregunta_2_limitaciones_2020.py
 ```
-**Pregunta 4:**
+**Pregunta 6:**
 
 ```
-python Question4.py
+python Question6.py
 ```
 Los scripts buscan el CSV automáticamente en las carpetas del repositorio. Si no lo encuentran, abre el script y escribe la ruta completa en la variable `CSV_PATH` (al inicio del archivo), por ejemplo:
 
@@ -102,7 +102,7 @@ CSV_PATH = r"C:\ruta\completa\conjunto_de_datos_ageb_urbana_31_cpv2020.csv"
 |---|---|---|
 | Pregunta 1 | Rankings por proporción y por número de viviendas sin internet, correlación de Spearman, coincidencia en el Top 10 | `pregunta_1_resultado.csv`, `pregunta_1_priorizacion.png` |
 | Pregunta 2 | Antigüedad y cobertura del dato, alcance de la variable de internet, sensibilidad de la priorización | `pregunta_2_sensibilidad.csv`, `pregunta_2_limitaciones_2020.png` |
-| Pregunta 4 | Rankings del Top 10 por mayor % sin Internet y por mayor volumen sin Internet, coincidencia en el Top 10 y correlación de Pearson | `pregunta_4_resultado.csv`, `pregunta_4_comparacion.png` |
+| Pregunta 6 | Rankings del Top 10 por mayor % sin Internet y por mayor volumen sin Internet, coincidencia en el Top 10 y correlación de Pearson | `pregunta_6_resultado.csv`, `pregunta_6_comparacion.png` |
 
 Los archivos se guardan en la carpeta desde donde se ejecuta el comando.
 
