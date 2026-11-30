@@ -100,4 +100,4 @@ out_png = Path.cwd() / "pregunta_6_resultado.csv"
 plt.savefig(out_png, dpi=300)
 plt.close()
 
-print(f"\nArchivos guardados:\n- {out_csv}\n- {out_png}")
+print(f"\nArchivos guardados:\n- {out_csv}\n- {out_png}") 
