@@ -134,7 +134,7 @@ El script de la Pregunta 4 lee `Database/db_2020_CLEAN.csv` (relativo a la carpe
 | Pregunta 2 | Antigüedad y cobertura del dato, alcance de la variable de internet, sensibilidad de la priorización | `pregunta_2_sensibilidad.csv`, `pregunta_2_limitaciones_2020.png` |
 | Pregunta 3 | Comprobaciones de calidad (faltantes, suma municipal = total estatal), Top 10 municipios por número de viviendas sin internet con su % del total estatal y % acumulado, municipios necesarios para reunir el 50% y el 80%, comprobación con `VIVPARH_CV` | `pregunta_3_resultado.csv`, `pregunta_3_concentracion.png` |
 | Pregunta 4 | Clasificación de filas por nivel (estatal, municipal, localidad urbana, AGEB, manzana), suma de `POBTOT` con y sin filtrar nivel, cobertura municipio vs. localidades urbanas, consistencia entre niveles urbanos, distorsión de promedios (`GRAPROES`) y ejemplo con Mérida | `pregunta_4_niveles.csv`, `pregunta_4_municipios.csv`, `pregunta_4_registros.png` |
-| Pregunta 5 | Comparación del porcentaje de acceso a internet por municipio frente al porcentaje estatal y brechas respecto al promedio | `pregunta_5_resultado.csv`,` pregunta_5_diferencias_estatal.png` |
+| Pregunta 5 | Comparación del porcentaje de acceso a internet por municipio frente al porcentaje estatal y brechas respecto al promedio | `pregunta_5_resultado.csv`,`pregunta_5_diferencias_estatal.png` |
 | Pregunta 6 | Rankings del Top 10 por mayor % sin Internet y por mayor volumen sin Internet, coincidencia en el Top 10 y correlación de Pearson | `pregunta_6_resultado.csv`, `pregunta_6_comparacion.png` |
 
 Los archivos se guardan en la carpeta desde donde se ejecuta el comando (excepto los de la Pregunta 4, que se guardan junto al script).
